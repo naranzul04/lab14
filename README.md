@@ -31,3 +31,11 @@ Cursor, Grok 4.7, 2026-12-16. Prompt: `prompts/ajil2.md`. Спецификаци
 `results/pw-v1.txt`: id локатор, demo-v1, **1 passed**. `results/pw-v2-broken.txt`: demo-v2, `TimeoutError: locator.click`, `#loginBtn` 10000 мс. AI-ийн санал `button.btn-primary` (`prompts/ajil3.md`). `results/pw-v2-healed.txt`: **1 passed**. `getByRole('button', { name: 'Нэвтрэх' })` нь `results/pw-semantic-v1.txt` ба `results/pw-semantic-v2.txt` дээр хоёуланд **1 passed**.
 
 Self-healing нь аль хэдийн эвдэрсэн тестийг шинэ DOM-оос сэргээхэд тохирно. Энэ санал зөвхөн v2-ийн `btn-primary` класст таарна, v1 дээр тэр класс байхгүй. Семантик локатор товчны үүрэг ба нэрээр хайдаг тул id, класс солигдсон ч v1, v2 хоёуланд нь үлддэг. Урьдчилан сэргийлэлт эмчилгээнээс дээр: `getByRole`-ийг анхнаас нь бичвэл v2 рүү шилжихэд тест унахгүй. Self-healing-ийг нөөц гэж үлдээнэ, шинэ локаторыг хүн шалгаж байж оруулна. Класс дээр суурилсан засвар дараагийн загвар солиход дахин хуучна.
+
+## Ажил 4 — Synthetic өгөгдөл
+
+`check_data.py`-г гараар бичсэн. AI зөвхөн CSV үүсгэсэн. Prompt: `prompts/ajil4.md`.
+
+`users-bad.csv` дээр суулгасан 9 асуудлыг `results/check-bad.txt` бүгдийг олсон: мөрийн тоо 5, хоосон name/country/role, буруу и-мэйл хоёр, нас 200 ба 0, `bold@example.com` давхардал. 6-р мөрийн 119 нас, зөв и-мэйлийг зөрчил гэж тоолоогүй.
+
+Эхний 20 мөрөнд (`results/check-v1.txt`) дөрвөн асуудал байсан: мөр 7 нас 200, мөр 9 улс хоосон, мөр 15 `nara@`, мөр 12 ба 18 `davaa@example.com` давхардсан. Prompt 2-т мөрийн тоо, хоосон талбар, давхардал, и-мэйлийн хэлбэр, 0–120 насны хязгаарыг тоогоор заасан. `results/check-v2.txt`: мөрийн тоо 20, асуудал олдсонгүй. Одоогийн `users.csv` энэ цэвэр хувилбар.

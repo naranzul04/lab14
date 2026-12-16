@@ -1,0 +1,6 @@
+name,email,age,country,role
+,bad-email,200,Mongolia,student
+Bold,bold@example.com,25,Mongolia,teacher
+Sara,bold@example.com,30,,admin
+Dorj,not-an-email,0,Mongolia,
+Tsetseg,tsetseg@example.com,119,Mongolia,nurse
