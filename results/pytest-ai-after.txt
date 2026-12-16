@@ -1,0 +1,28 @@
+============================= test session starts =============================
+platform win32 -- Python 3.11.5, pytest-9.2.0, pluggy-1.7.0 -- C:\пх чанарын баталгаа ба туршилт\lab\lab14\lab14-ai-qa\venv\Scripts\python.exe
+cachedir: .pytest_cache
+rootdir: C:\пх чанарын баталгаа ба туршилт\lab\lab14\lab14-ai-qa
+configfile: pyproject.toml
+collecting ... collected 19 items
+
+tests_ai/test_validators.py::test_email_accepted_when_spec_rules_hold[user@b.co] PASSED [  5%]
+tests_ai/test_validators.py::test_email_accepted_when_spec_rules_hold[a@b.com] PASSED [ 10%]
+tests_ai/test_validators.py::test_email_accepted_when_spec_rules_hold[a@.com] PASSED [ 15%]
+tests_ai/test_validators.py::test_email_accepted_when_spec_rules_hold[a@nottest.com] PASSED [ 21%]
+tests_ai/test_validators.py::test_email_rejected_when_a_spec_rule_fails[userexample.com] PASSED [ 26%]
+tests_ai/test_validators.py::test_email_rejected_when_a_spec_rule_fails[a@@b.com] PASSED [ 31%]
+tests_ai/test_validators.py::test_email_rejected_when_a_spec_rule_fails[a@b@c.com] PASSED [ 36%]
+tests_ai/test_validators.py::test_email_rejected_when_a_spec_rule_fails[a@bcom] PASSED [ 42%]
+tests_ai/test_validators.py::test_email_rejected_when_a_spec_rule_fails[@b.com] PASSED [ 47%]
+tests_ai/test_validators.py::test_email_rejected_when_a_spec_rule_fails[a@test.com] PASSED [ 52%]
+tests_ai/test_validators.py::test_email_rejected_when_a_spec_rule_fails[A@TEST.COM] PASSED [ 57%]
+tests_ai/test_validators.py::test_email_rejected_when_a_spec_rule_fails[] PASSED [ 63%]
+tests_ai/test_validators.py::test_password_strength_follows_spec[short-weak] PASSED [ 68%]
+tests_ai/test_validators.py::test_password_strength_follows_spec[1234567-weak] PASSED [ 73%]
+tests_ai/test_validators.py::test_password_strength_follows_spec[-weak] PASSED [ 78%]
+tests_ai/test_validators.py::test_password_strength_follows_spec[12345678-medium] PASSED [ 84%]
+tests_ai/test_validators.py::test_password_strength_follows_spec[abcdefgh-medium] PASSED [ 89%]
+tests_ai/test_validators.py::test_password_strength_follows_spec[abcdefg1-strong] PASSED [ 94%]
+tests_ai/test_validators.py::test_password_strength_follows_spec[abc12345-strong] PASSED [100%]
+
+============================= 19 passed in 0.08s ==============================
