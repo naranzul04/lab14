@@ -1,0 +1,14 @@
+============================= test session starts =============================
+platform win32 -- Python 3.11.5, pytest-9.2.0, pluggy-1.7.0 -- C:\пх чанарын баталгаа ба туршилт\lab\lab14\lab14-ai-qa\venv\Scripts\python.exe
+cachedir: .pytest_cache
+rootdir: C:\пх чанарын баталгаа ба туршилт\lab\lab14\lab14-ai-qa
+configfile: pyproject.toml
+collecting ... collected 5 items
+
+tests_ai_code_only/test_validators.py::test_no_at_is_invalid PASSED      [ 20%]
+tests_ai_code_only/test_validators.py::test_any_single_at_without_test_domain_is_valid PASSED [ 40%]
+tests_ai_code_only/test_validators.py::test_endswith_test_com_is_invalid PASSED [ 60%]
+tests_ai_code_only/test_validators.py::test_upper_test_com_is_valid_because_code_is_case_sensitive PASSED [ 80%]
+tests_ai_code_only/test_validators.py::test_password_thresholds_match_the_function PASSED [100%]
+
+============================== 5 passed in 0.12s ==============================
