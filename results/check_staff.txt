@@ -1,0 +1,95 @@
+
+== Uniqueness ==
+  Мөр 104: U1 яг ижил мөр
+  Мөр 117: U2 staff_id өөр хүнд давхардсан
+  Мөр 144: U2 staff_id өөр хүнд давхардсан
+  Мөр 165: U1 яг ижил мөр
+  Мөр 227: U1 яг ижил мөр
+  Мөр 238: U2 staff_id өөр хүнд давхардсан
+  Мөр 241: U2 staff_id өөр хүнд давхардсан
+  Мөр 242: U1 яг ижил мөр
+  Мөр 275: U1 яг ижил мөр
+  Мөр 292: U1 яг ижил мөр
+
+== Completeness ==
+  Мөр 29: C1 email утгагүй
+  Мөр 53: C2 room орлуулагч
+  Мөр 56: C1 email утгагүй
+  Мөр 66: C1 email утгагүй
+  Мөр 69: C1 email утгагүй
+  Мөр 85: C2 ext_phone орлуулагч
+  Мөр 91: C2 room орлуулагч
+  Мөр 94: C2 ext_phone орлуулагч
+  Мөр 105: C1 email утгагүй
+  Мөр 141: C1 email утгагүй
+  Мөр 143: C1 email утгагүй
+  Мөр 152: C2 room орлуулагч
+  Мөр 160: C1 email утгагүй
+  Мөр 199: C2 room орлуулагч
+  Мөр 219: C2 room орлуулагч
+  Мөр 233: C2 ext_phone орлуулагч
+  Мөр 259: C2 room орлуулагч
+
+== Validity ==
+  Мөр 20: V2 email формат
+  Мөр 46: V3 hire_date as-of-оос хойш
+  Мөр 58: V3 hire_date формат
+  Мөр 72: V2 email формат
+  Мөр 97: V2 email формат
+  Мөр 125: V2 email формат
+  Мөр 147: V3 hire_date формат
+  Мөр 151: V2 email формат
+  Мөр 163: V2 email формат
+  Мөр 243: V2 email формат
+  Мөр 270: V2 email формат
+  Мөр 274: V3 hire_date as-of-оос хойш
+  Мөр 295: V3 hire_date формат
+
+== Consistency ==
+  Мөр 14: K2 firstname латин үсэг
+  Мөр 38: K1 firstname илүү зай
+  Мөр 55: K1 lastname илүү зай
+  Мөр 74: K2 firstname латин үсэг
+  Мөр 76: K4 education жагсаалтад байхгүй
+  Мөр 99: K2 firstname латин үсэг
+  Мөр 100: K1 firstname илүү зай
+  Мөр 102: K1 lastname илүү зай
+  Мөр 118: K2 firstname латин үсэг
+  Мөр 122: K4 education жагсаалтад байхгүй
+  Мөр 130: K4 education жагсаалтад байхгүй
+  Мөр 172: K1 firstname илүү зай
+  Мөр 182: K4 education жагсаалтад байхгүй
+  Мөр 186: K2 lastname латин үсэг
+  Мөр 218: K1 lastname илүү зай
+  Мөр 225: K4 education жагсаалтад байхгүй
+  Мөр 229: K1 education илүү зай
+  Мөр 262: K2 firstname латин үсэг
+  Мөр 288: K1 lastname илүү зай
+
+== Accuracy ==
+  Мөр 36: A2 unit_name лавлахтай таарахгүй
+  Мөр 121: A2 unit_name лавлахтай таарахгүй
+  Мөр 149: A2 unit_name лавлахтай таарахгүй
+  Мөр 194: A2 unit_name лавлахтай таарахгүй
+  Мөр 231: A2 unit_name лавлахтай таарахгүй
+
+== Timeliness ==
+  Мөр 16: T1 updated_at хуучирсан
+  Мөр 21: T1 updated_at хуучирсан
+  Мөр 30: T1 updated_at хуучирсан
+  Мөр 191: T1 updated_at хуучирсан
+  Мөр 192: T1 updated_at хуучирсан
+  Мөр 256: T1 updated_at хуучирсан
+  Мөр 261: T1 updated_at хуучирсан
+  Мөр 282: T1 updated_at хуучирсан
+
+ДҮГНЭЛТ (нийт 296 мөр)
+Хэмжүүр         Зөрчилтэй мөр     Оноо
+Uniqueness                 10    96.6%
+Completeness               17    94.3%
+Validity                   13    95.6%
+Consistency                19    93.6%
+Accuracy                    5    98.3%
+Timeliness                  8    97.3%
+
+k-anonymity (unit_id, job_title, education): ганц таарах (k=1) мөр — 61
