@@ -69,11 +69,21 @@ def test_completeness_allows_empty_optional_phone():
     assert check_completeness(rows_of(row(ext_phone=""))) == []
 
 
+def test_completeness_flags_whitespace_only_room():
+    rows = rows_of(row(room=" "))
+    assert check_completeness(rows) == [(2, "C2 room орлуулагч")]
+
+
 def test_validity_finds_bad_email_and_future_hire():
     rows = rows_of(row(email="bold@@example.edu", hire_date="2026-09-02"))
     codes = [code for _, code in check_validity(rows)]
     assert "V2 email формат" in codes
     assert "V3 hire_date as-of-оос хойш" in codes
+
+
+def test_validity_rejects_trailing_dot_in_email():
+    rows = rows_of(row(email="nomin.n@example.edu."))
+    assert check_validity(rows) == [(2, "V2 email формат")]
 
 
 def test_validity_does_not_format_check_a_placeholder():

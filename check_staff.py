@@ -38,7 +38,7 @@ JOB_TITLES = {
 }
 EDUCATION = {"Бакалавр", "Магистр", "Доктор"}
 NAME_RE = re.compile(r"^[А-Яа-яЁёӨөҮү]+(?:-[А-Яа-яЁёӨөҮү]+)*$")
-EMAIL_RE = re.compile(r"^[^@\s,;]+@[^@\s,;]+\.[^@\s,;]+$")
+EMAIL_RE = re.compile(r"^[^@\s,;]+@[^@\s,;]+\.[^@\s,;.]+$")
 STAFF_ID_RE = re.compile(r"^S\d{5}$")
 PHONE_RE = re.compile(r"^\d{4}$")
 ROOM_RE = re.compile(r"^\d{3}[а-яөүё]?$")
@@ -89,8 +89,9 @@ def check_completeness(rows):
             if is_placeholder(r.get(field)):
                 found.append((n, f"C1 {field} утгагүй"))
         for field in OPTIONAL:
-            raw = r.get(field)
-            if raw is not None and raw.strip() != "" and is_placeholder(raw):
+            raw = r.get(field) or ""
+            # Хоосон нүд зөвшөөрөгдөнө. Зөвхөн зайтай нүд орлуулагч.
+            if raw != "" and is_placeholder(raw):
                 found.append((n, f"C2 {field} орлуулагч"))
     return found
 

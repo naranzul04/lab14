@@ -20,6 +20,7 @@
   Мөр 85: C2 ext_phone орлуулагч
   Мөр 91: C2 room орлуулагч
   Мөр 94: C2 ext_phone орлуулагч
+  Мөр 95: C2 room орлуулагч
   Мөр 105: C1 email утгагүй
   Мөр 141: C1 email утгагүй
   Мөр 143: C1 email утгагүй
@@ -36,6 +37,7 @@
   Мөр 58: V3 hire_date формат
   Мөр 72: V2 email формат
   Мөр 97: V2 email формат
+  Мөр 113: V2 email формат
   Мөр 125: V2 email формат
   Мөр 147: V3 hire_date формат
   Мөр 151: V2 email формат
@@ -86,8 +88,8 @@
 ДҮГНЭЛТ (нийт 296 мөр)
 Хэмжүүр         Зөрчилтэй мөр     Оноо
 Uniqueness                 10    96.6%
-Completeness               17    94.3%
-Validity                   13    95.6%
+Completeness               18    93.9%
+Validity                   14    95.3%
 Consistency                19    93.6%
 Accuracy                    5    98.3%
 Timeliness                  8    97.3%

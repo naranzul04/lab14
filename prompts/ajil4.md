@@ -9,7 +9,7 @@
 
 20 мөр зохиомол хэрэглэгчийн CSV үүсгэ: `name,email,age,country,role`. PII агуулаагүй, бодит мэт боловч бүрэн зохиомол. И-мэйл `@example.com` дээр байг.
 
-Эхний гаралтын алдаа (`results/check-v1.txt`):
+Эхний файл: `users-v1.csv`. Гаралт (`python check_data.py users-v1.csv`, `results/check-v1.txt`):
 
 ```text
 Мөр 7: age=200 — мужаас гадуур
